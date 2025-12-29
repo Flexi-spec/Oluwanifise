@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paul Oluwanifise | Creative Narrative Designer</title>
+
+<meta name="title" content="Paul Oluwanifise | Creative Narrative Designer">
+<meta name="description" content="Creative graphic designer crafting raw ideas into compelling visual narratives. Branding marketing and digital design based in Ile Ife Nigeria.">
+<meta name="author" content="Fatunbi Oluwanifise Paul">
+<meta name="keywords" content="Graphic Designer Nigeria Branding Flyer Design Church Media Corporate Design">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Paul Oluwanifise | Creative Narrative Designer">
+<meta property="og:description" content="Where ideas meet design. Visuals that connect hearts to a message.">
+<meta property="og:image" content="profile.jpg">
+<meta property="og:url" content="https://bypinf.studio">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paul Oluwanifise | Creative Narrative Designer">
+<meta name="twitter:description" content="Crafting raw ideas into compelling visual narratives.">
+<meta name="twitter:image" content="profile.jpg">
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+--primary:#4facfe;
+--accent:#ff4da6;
+--bg:#0b0e14;
+--bg-soft:#11151f;
+--card:#151a26;
+--text-main:#f2f4f8;
+--text-sub:#a1a6b3;
+--border:rgba(255,255,255,0.06);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+background:var(--bg);
+color:var(--text-main);
+font-family:Outfit,sans-serif;
+overflow-x:hidden;
+line-height:1.7;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:22px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(11,14,20,0.75);
+backdrop-filter:blur(14px);
+z-index:999;
+}
+
+.logo{
+font-family:Space Grotesk;
+font-weight:700;
+font-size:1.3rem;
+color:var(--primary);
+}
+
+.hero{
+height:100vh;
+display:grid;
+grid-template-columns:1.1fr 0.9fr;
+align-items:center;
+padding:0 10%;
+gap:60px;
+background:radial-gradient(circle at 80% 20%,rgba(79,172,254,0.15),transparent 45%);
+}
+
+.hero-img{
+position:relative;
+width:100%;
+max-width:420px;
+margin-left:auto;
+border-radius:40px;
+overflow:hidden;
+box-shadow:0 40px 80px rgba(0,0,0,0.6);
+}
+
+.hero-img img{
+width:100%;
+height:100%;
+object-fit:cover;
+filter:grayscale(10%);
+}
+
+.hero-content p:first-child{
+letter-spacing:6px;
+font-size:0.75rem;
+font-weight:600;
+color:var(--primary);
+margin-bottom:20px;
+}
+
+.hero h1{
+font-family:Space Grotesk;
+font-size:clamp(3.2rem,6.5vw,5.5rem);
+line-height:1;
+margin-bottom:25px;
+}
+
+.hero span{
+background:linear-gradient(90deg,var(--primary),var(--accent));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero-desc{
+font-size:1.15rem;
+color:var(--text-sub);
+}
+
+.glass-card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:28px;
+padding:36px;
+box-shadow:0 20px 50px rgba(0,0,0,0.45);
+transition:transform 0.45s ease,box-shadow 0.45s ease;
+}
+
+.glass-card:hover{
+transform:translateY(-10px);
+box-shadow:0 40px 80px rgba(0,0,0,0.7);
+}
+
+.bento-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:24px;
+padding:140px 10%;
+}
+
+.bento-large{grid-column:span 2;grid-row:span 2}
+.bento-wide{grid-column:span 2}
+
+.gallery{
+padding:120px 10%;
+background:var(--bg-soft);
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:28px;
+}
+
+.gallery-item{
+position:relative;
+border-radius:30px;
+overflow:hidden;
+height:360px;
+cursor:pointer;
+}
+
+.gallery-item img{
+width:100%;
+height:100%;
+object-fit:cover;
+transform:scale(1.1);
+transition:transform 1.2s ease,filter 0.8s ease;
+}
+
+.gallery-item:hover img{
+transform:scale(1);
+filter:brightness(0.7);
+}
+
+.gallery-overlay{
+position:absolute;
+inset:0;
+display:flex;
+flex-direction:column;
+justify-content:flex-end;
+padding:32px;
+background:linear-gradient(transparent,rgba(0,0,0,0.85));
+opacity:0;
+transition:opacity 0.6s ease;
+}
+
+.gallery-item:hover .gallery-overlay{
+opacity:1;
+}
+
+.contact-section{
+padding:160px 10%;
+text-align:center;
+background:var(--bg);
+}
+
+.btn-main{
+padding:20px 44px;
+background:linear-gradient(135deg,var(--primary),var(--accent));
+color:white;
+border-radius:60px;
+font-weight:600;
+text-decoration:none;
+display:inline-block;
+box-shadow:0 25px 50px rgba(79,172,254,0.4);
+transition:transform 0.4s ease,box-shadow 0.4s ease;
+}
+
+.btn-main:hover{
+transform:translateY(-6px);
+box-shadow:0 45px 80px rgba(255,77,166,0.55);
+}
+
+@media(max-width:900px){
+.hero{grid-template-columns:1fr;padding-top:120px}
+.hero-img{margin:0 auto}
+.bento-grid{grid-template-columns:1fr}
+.bento-large,.bento-wide{grid-column:span 1}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Fatunbi Oluwanifise Paul</div>
+<div style="font-size:0.75rem;font-weight:600;letter-spacing:2px">Remotely</div>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<p data-aos="fade-down">WHERE IDEAS MEET DESIGN</p>
+<h1 data-aos="fade-right" data-aos-delay="200">
+PAUL<br><span>OLUWANIFISE</span>
+</h1>
+<p class="hero-desc" data-aos="fade-up" data-aos-delay="400">
+Creative and insightful graphic designer crafting raw ideas into compelling visual narratives. Blending technical structure with artistic clarity to help brands communicate with impact.
+</p>
+</div>
+
+<div class="hero-img" data-aos="zoom-in" data-aos-delay="300">
+<img src="profile.jpg" alt="Paul Oluwanifise Portrait">
+</div>
+</section>
+
+<section class="bento-grid">
+<div class="glass-card bento-large" data-aos="zoom-in">
+<h3 style="font-size:2rem;margin-bottom:18px">Professional Summary</h3>
+<p style="color:var(--text-sub)">
+Bachelor of Science in Computer Information Systems from Obafemi Awolowo University. My work balances logic aesthetics and clarity enabling designs that feel intentional scalable and emotionally resonant.
+</p>
+</div>
+
+<div class="glass-card bento-wide" data-aos="fade-left">
+<h3>Design Expertise</h3>
+<p style="margin-top:10px;color:var(--text-sub)">
+Brand identity marketing collateral vector illustration and visual storytelling using Photoshop CorelDRAW Illustrator and Canva.
+</p>
+</div>
+
+<div class="glass-card" data-aos="fade-up">
+<h4>Branding</h4>
+<p style="font-size:0.85rem;color:var(--text-sub)">Logos brand systems and identity design.</p>
+</div>
+
+<div class="glass-card" data-aos="fade-up" data-aos-delay="120">
+<h4>Marketing</h4>
+<p style="font-size:0.85rem;color:var(--text-sub)">Flyers business cards and corporate visuals.</p>
+</div>
+</section>
+
+<section class="gallery">
+<h2 style="font-family:Space Grotesk;font-size:3rem;margin-bottom:60px" data-aos="fade-right">
+Selected Works
+</h2>
+
+<div class="gallery-grid">
+<div class="gallery-item" data-aos="fade-up">
+<img src="34992.png">
+<div class="gallery-overlay">
+<h3>Brithday Design</h3>
+<p>Cool and inviting</p>
+</div>
+</div>
+
+<div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+<img src="91625.png">
+<div class="gallery-overlay">
+<h3>Corporate Identity</h3>
+<p>Brand stationery and flyers</p>
+</div>
+</div>
+
+<div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+<img src="81773.png">
+<div class="gallery-overlay">
+<h3>Campaign Flyer</h3>
+<p>Productive flyer</p>
+</div>
+</div>
+
+<div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+<img src="48650.png">
+<div class="gallery-overlay">
+<h3>TikTok Official Match</h3>
+<p>Captivating & Creative Flyer</p>
+</div>
+</div>
+
+<div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+<img src="72480.png">
+<div class="gallery-overlay">
+<h3>Milestone Media</h3>
+<p>Graduation flyer design</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="contact-section">
+<h2 style="font-family:Space Grotesk;font-size:4rem" data-aos="zoom-in">
+Lets Connect
+</h2>
+
+<p data-aos="fade-up" style="margin:25px auto 55px;max-width:620px;color:var(--text-sub)">
+Available for freelance projects and professional collaborations.
+</p>
+
+<a href="mailto:bypinf123@gmail.com" class="btn-main" data-aos="fade-up" data-aos-delay="200">
+SEND AN EMAIL
+</a>
+
+<div style="margin-top:60px;font-size:1.6rem;display:flex;justify-content:center;gap:34px" data-aos="fade-up" data-aos-delay="350">
+<a href="tel:07040090822" style="color:var(--text-main)"><i class="fas fa-phone"></i></a>
+<a href="https://linkedin.com" style="color:var(--text-main)"><i class="fab fa-linkedin"></i></a>
+<a href="https://pinterest.com/bypinf" style="color:var(--text-main)"><i class="fab fa-pinterest"></i></a>
+</div>
+
+<p style="margin-top:120px;font-size:0.7rem;color:#777">
+© 2025 BYPINF DESIGN ALL RIGHTS RESERVED
+</p>
+</section>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({
+duration:1200,
+easing:"ease-out-cubic",
+once:false
+});
+</script>
+
+</body>
+</html>
